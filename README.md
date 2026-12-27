@@ -1,23 +1,30 @@
-<img src="assets/sheets/header.webp" width="100%" align="top" alt="Sushruth Shivaraju. Robotics and AI, RWTH Aachen.">
+<img src="assets/home/header.webp" width="100%" align="top" alt="Sushruth Shivaraju. I build robots that handle everyday tasks, and AI tools that show their sources. Master’s student, RWTH Aachen. Film: 42 copies of the EBiM robot working in simulation.">
 
-<a href="https://github.com/Sushruths04/transfergap-nebius-nvidia"><img src="assets/sheets/tg.webp" width="100%" align="top" alt="TransferGap: Copying is easy. Copying well is not. One person shows a task. Robot arms repeat it. I find out which step makes them miss, and fix that step. How it works: Watch a person, then Copy to each arm, then Find what fails, then Fix and re-test."></a>
+## Robots
 
-<a href="https://github.com/Sushruths04/elrobot-hackathon"><img src="assets/sheets/el.webp" width="100%" align="top" alt="ElRobot: It had a weekend. So did we. A real arm that finds pens on a desk, picks them up and puts them in a box. Then it checks its own work. How it works: Look, then Aim, then Grab, then Check, try again."></a>
+<a href="https://github.com/Sushruths04/Ebim_task3_hackthon"><img src="assets/home/eb.webp" width="100%" align="top" alt="EBiM Challenge. A two-armed mobile robot that brings a meal, sets the table and clears it. Simulation: 7 of 7 full trays delivered."></a>
 
-<a href="https://github.com/Sushruths04/Ebim_task3_hackthon"><img src="assets/sheets/eb.webp" width="100%" align="top" alt="EBiM: Dinner, with a little help. A robot for assisted living. It brings the cup, bowl and plate to the table, and clears them again. How it works: See the dishes, then Plan a route, then Carry, then Measure, or stop."></a>
+<a href="https://github.com/Sushruths04/Ebim_task3_hackthon#simulation-results"><img src="assets/home/eb2.webp" width="100%" align="top" alt="Three films from simulation: carrying the tray, setting the table, clearing up."></a>
 
-<img src="assets/sheets/th.webp" width="100%" align="top" alt="Master’s thesis: Tell it what. Not how. You say what you need. Arms from different makers do the work. Released soon.">
+<a href="https://github.com/Sushruths04/elrobot-hackathon"><img src="assets/home/el.webp" width="100%" align="top" alt="ElRobot. A real robot arm that pulls out a tissue, wipes up coffee beans and sorts pens. Built in 48 hours in Berlin."></a>
 
-<a href="https://github.com/Sushruths04/Rag_web_pipeline"><img src="assets/sheets/gr.webp" width="100%" align="top" alt="GRAFT Studio: Your AI found an answer. Was it the right page? It reads your PDFs, writes questions with known answers, and scores your search. No AI judge. How it works: Read PDFs, then Write questions, then Search, then Score by rules."></a>
+<a href="https://github.com/Sushruths04/transfergap-nebius-nvidia"><img src="assets/home/tg.webp" width="100%" align="top" alt="TransferGap. One person shows a task on video, robot arms copy it, and the system repairs the step that fails. Simulation: 60 of 60 blocks placed after the fixes, 31 of 60 before on the UR5e."></a>
 
-<a href="https://github.com/Sushruths04/lightning-ai-trial"><img src="assets/sheets/se.webp" width="100%" align="top" alt="Sepsis Atlas: The answer was there. In 26 places. It links warning signs to outcomes, and every claim leads back to its source. How it works: Read papers, then Extract claims, then Check each source, then Rank the signs."></a>
+<img src="assets/home/th.webp" width="100%" align="top" alt="Thesis research, RWTH Aachen. One control system for many robots. Work in progress, private for now.">
 
-<a href="https://github.com/Sushruths04/NeuroBytes"><img src="assets/sheets/ne.webp" width="100%" align="top" alt="NeuroBytes: Watch a video. It guesses which. From three seconds of brain signals, it picks the video you were watching out of 102. How it works: Record EEG, then Compare, then Combine, then Rank 102 videos."></a>
+## AI and data
 
-<a href="https://hub4lca.e3d.rwth-aachen.de"><img src="assets/sheets/hu.webp" width="100%" align="top" alt="HUB4LCA: Every house has a footprint. Look up yours. Pick a type of German town and see the energy and carbon behind its homes. How it works: Pick a town, then Load the model, then Read the score, then Download data."></a>
+<p>
+<a href="https://github.com/Sushruths04/Rag_web_pipeline"><img src="assets/home/gr.webp" width="49.6%" align="top" alt="GRAFT Studio. Checks whether a document search finds the right page."></a> <a href="https://github.com/Sushruths04/lightning-ai-trial"><img src="assets/home/se.webp" width="49.6%" align="top" alt="Sepsis Atlas. Connects warning signs of sepsis to patient outcomes, from 26 papers."></a>
+</p>
+<p>
+<a href="https://github.com/Sushruths04/NeuroBytes"><img src="assets/home/ne.webp" width="49.6%" align="top" alt="NeuroBytes. Works out which of 102 videos a person watched from EEG. 36% right on the first guess."></a> <a href="https://hub4lca.e3d.rwth-aachen.de"><img src="assets/home/hu.webp" width="49.6%" align="top" alt="HUB4LCA. Energy use and carbon footprint of typical homes in German towns."></a>
+</p>
 
+## Smaller projects
 
-
-**Smaller things:** [Third Eye](https://github.com/Sushruths04/A1-third-eye), answers for blind people · [DoodleBook](https://github.com/Sushruths04/Doodle-book), a drawing becomes a storybook · [Four small apps](https://github.com/Sushruths04/build-small-hackathon-apps)
+- [Third Eye](https://github.com/Sushruths04/A1-third-eye): describes photos aloud for blind and low-vision people
+- [DoodleBook](https://github.com/Sushruths04/Doodle-book): turns a child’s drawing into an illustrated storybook
+- [Four small apps](https://github.com/Sushruths04/build-small-hackathon-apps): built on small AI models
 
 [LinkedIn](https://linkedin.com/in/sushruth-shivaraju-396396169) · [All repositories](https://github.com/Sushruths04?tab=repositories)
